@@ -1,0 +1,7 @@
+{
+  "short_name": "CDR",
+  "name": "Community Disaster Response",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#ffffff"
+}
