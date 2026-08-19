@@ -1,1 +1,0 @@
-# community-disaster-management
